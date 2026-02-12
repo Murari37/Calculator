@@ -1,0 +1,16 @@
+import os 
+import shutil
+print(os.getcwd())
+print(os.listdir())
+os.chdir("C:\Users\Murari\Downloads")
+print(os.getcwd())
+print(os.listdir())
+os.mkdir("folder1")
+print(os.listdir())
+os.makedirs("folder2/sub1")
+print(os.listdir())
+os.remove()
+os.rmdir("folder1")
+os.makedirs("folder2/sub1")
+shutil.rmtree("folder2")
+print(os.listdir())                         

@@ -1,0 +1,63 @@
+'''import tkinter as t
+root=t.Tk()
+root.title("GUI")
+root.configure(bg="lightblue")
+root.geometry("400x500")
+l1=t.Label(root,text="Username",font=("bold",20))
+l1.pack(pady=15)
+name_entry=t.Entry(root,fg="black",width=30,font=("bold",20))
+name_entry.pack(pady=5)
+l2=t.Label(root,text="Age",font=("bold",20))
+l2.pack(pady=10)
+name_entry1=t.Entry(root,fg="black",width=30,font=("bold",20))
+name_entry1.pack(pady=5)
+l3=t.Label(root,text="Branch",font=("bold",20))
+l3.pack(pady=10)
+name_entry2=t.Entry(root,fg="black",width=30,font=("bold",20))
+name_entry2.pack(pady=5)
+v=t.IntVar()
+c1=t.Checkbutton(root,text="I agree terms & conditions",font=("bold",20),variable=v)
+c1.pack(pady=5)
+def submit_data():
+    name=name_entry.get()
+    age=name_entry1.get()
+    branch=name_entry2.get()
+    agree=v.get()
+    if name=="" or agree=="" or branch=="":
+        l5.config(text="Please fill all field",fg="red")
+    elif not name.isalpha():
+        l5.config(text="Name should be starts with alphabet",fg="red")
+    elif not age.isdigit():
+        l5.config(text="Age should starts with number",fg="red")
+    elif agree==0:
+        l5.config(text="Please accept the terms and conditions",fg="red")
+    else:
+        l5.config(text=f"Name: {name}\n Age: {age}\n Branch: {branch}",fg="green")
+b=t.Button(root,text="submit",bg="blue",fg="white",width=15,font=("bold",20),command=submit_data)
+b.pack(pady=15)
+l5=t.Label(root,text="")
+l5.pack(pady=5)
+root.mainloop()'''
+
+import tkinter as t
+r=t.Tk()
+f=t.Frame(r,bg="lightblue",width=300,height=400)
+f.pack(pady=20)
+l=t.Label(f,text="Username",font=("bold",20))
+l.pack(pady=15)
+e=t.Entry(f,bg="yellow",fg="black",width=30,font=("bold",20))
+e.pack(pady=10)
+v=t.IntVar()
+c=t.Checkbutton(f,text="I agree",font=("bold",20),variable=v)
+c.pack(pady=10)
+b=t.Button(f,bg="pink",fg="blue",width=15,text="submit")
+b.pack(pady=10)
+
+h=t.Canvas(r,bg="green",width=300,height=400)
+h.pack(pady=20)
+h.create_rectangle(100,150,200,350)
+h.create_oval(100,100,200,200)
+h.create_line(0,0,200,100)
+h.create_text(100,100,text="this is canvas",font=("bold",20))
+h.create_polygon(100,200,150,100,200,150)
+r.mainloop()
